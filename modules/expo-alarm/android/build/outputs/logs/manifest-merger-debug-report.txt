@@ -1,0 +1,103 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:1:1-44:12
+INJECTED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:1:1-44:12
+	package
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:2:5-33
+		INJECTED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:1:11-69
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:3:3-77
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:3:20-74
+uses-permission#android.permission.USE_EXACT_ALARM
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:4:3-72
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:4:20-69
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:6:3-75
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:6:20-72
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:7:3-90
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:7:20-87
+uses-permission#android.permission.WAKE_LOCK
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:8:3-66
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:8:20-63
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:9:3-79
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:9:20-76
+application
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:11:3-43:17
+activity#expo.modules.alarm.AlarmActivity
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:12:5-17:36
+	android:turnScreenOn
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:16:9-36
+	android:showWhenLocked
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:15:9-38
+	android:exported
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:17:9-33
+	android:theme
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:14:9-68
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:13:9-38
+receiver#expo.modules.alarm.BootReceiver
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:19:5-29:16
+	android:exported
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:21:9-32
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:20:9-37
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.LOCKED_BOOT_COMPLETED+action:name:android.intent.action.MY_PACKAGE_REPLACED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:22:7-28:23
+action#android.intent.action.BOOT_COMPLETED
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:23:9-71
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:23:17-68
+action#android.intent.action.LOCKED_BOOT_COMPLETED
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:24:9-78
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:24:17-75
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:25:9-76
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:25:17-73
+action#android.intent.action.TIME_SET
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:26:9-65
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:26:17-62
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:27:9-73
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:27:17-70
+receiver#expo.modules.alarm.AlarmReceiver
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:31:5-33:36
+	android:exported
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:33:9-33
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:32:9-38
+receiver#expo.modules.alarm.ActionReceiver
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:35:5-37:36
+	android:exported
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:37:9-33
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:36:9-39
+service#expo.modules.alarm.AlarmForegroundService
+ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:39:5-42:57
+	android:exported
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:41:9-33
+	android:foregroundServiceType
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:42:9-54
+	android:name
+		ADDED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml:40:9-47
+uses-sdk
+INJECTED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml
+INJECTED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\marti\OneDrive\Desktop\Antigravity Projects\UpNudge\modules\expo-alarm\android\src\main\AndroidManifest.xml
